@@ -1,5 +1,7 @@
 # PocketBook to Readwise Sync
 
+![Yellow marker strokes lift off a book page as birds and fly into a card box](https://raw.githubusercontent.com/trieloff/pocketbook-readwise/main/docs/hero.webp)
+
 [![100% Vibe_Coded](https://img.shields.io/badge/100%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com)
 
 Automatically sync highlights from your PocketBook e-reader to Readwise.
